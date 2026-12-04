@@ -1,0 +1,19 @@
+{
+  "name": "musee-reussites-humanite",
+  "version": "1.0.0",
+  "description": "Le musée des réussites de l'Humanité (2006-2046) — Nuit de l'Info 2026",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2"
+  }
+}
